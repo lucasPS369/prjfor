@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(255, 228, 192);
+}
+.formulario{
+    text-align: center;
+    background-color: rgb(255, 241, 220);
+    width: 500px;
+    height: 350px;
+    margin: auto;
+    border: 1px solid rgb(48, 48, 48);
+    border-radius: 2.5%;
+    
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="formulario">
+        <h1>formulario do torcedor</h1>
+
+        <form action="trc.php" method="post">
+        <label for="nn">nome</label><input type="text" id="nn" required><br>
+        <label for="idd">idade</label><input type="number" id="idd" min="18" max="240" required><br>
+        <label for="cel">celular</label><input type="number" id="cel" required><br>
+        
+        <label for="">time do coração</label><select>
+            <option value="">    </option>
+            <option value="">santos</option>
+            <option value="">são paulo</option>
+            <option value="">palmeiras</option>
+            <option value="">corinthis</option>
+        </select><br><br>
+        
+        <label for="sc">você é sócio tocedor</label><input type="checkbox" id="sc" name="socio"><br><br>
+        
+        <label for="">frequencia com que vai para estadios</label><br>
+        <input type="radio" name="1" value=""><label for="1">1 vez ao mês</label>
+        <input type="radio" name="1" value=""><label for="3">3 vez ao mês</label>
+        <input type="radio" name="1" value=""><label for="m3">mais de 3 vez ao mês</label>
+        <br><br>
+        
+        <label for="">aceitar receber notificações</label><input type="checkbox"><br>
+        <input type="submit" value="enviar">
+    </form>
+    </div>
+
+
+</body>
+</html>
